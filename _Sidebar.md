@@ -4,11 +4,11 @@
 
 **[Manual](Manual)**
 
-1 **Introduction**
+**Introduction**
  * [Code Structure](Code Structure)
  * [Getting Started](Getting Started)
 
-2 **Usage**
+**Usage**
  * [Core Data Class](Core Data Class)
  * [Data Type Classes](Data Type Classes)
  * [Plot Functions](Plot Functions)
