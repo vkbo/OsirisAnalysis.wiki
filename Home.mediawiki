@@ -1,0 +1,7 @@
+== Osiris Analysis ToolBox for MATLAB ==
+
+Written by Veronica Berglyd Olsen<br>
+Department of Physics<br>
+University of Oslo, Norway
+
+=== Content ===
