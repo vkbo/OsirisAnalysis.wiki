@@ -4,4 +4,12 @@
 
 === Introduction ===
 
-* [[Manual:Code Structure]]
+* [[Code Structure]]
+* [[Getting Started]]
+
+=== Usage ===
+
+* [[Core Data Class]]
+* [[Data Type Classes]]
+* [[Plot Functions]]
+* [[Graphical User Interface]]
