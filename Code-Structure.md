@@ -1,7 +1,7 @@
 # Content
 
 1. [Structure](Code Structure#Structure)
- * [Level 1](Code Structure#Level 1): Core Data Class
+ * [Level 1: Core Data Class](Code Structure#Level 1: Core Data Class)
  * [Level 2](Code Structure#Level 2): Data Type Classes
  * [Level 3](Code Structure#Level 3): Plot Functions
  * [Level 4](Code Structure#Level 4): Graphical User Interface
