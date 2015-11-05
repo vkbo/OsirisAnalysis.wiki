@@ -1,7 +1,7 @@
 # Content
 
 1. [Structure](Code Structure#Structure)
-1. [Structure](Code Structure#Structure)
+··* [Level 1](Code Structure#Level 1) Core Data Class
 
 ## Structure
 
