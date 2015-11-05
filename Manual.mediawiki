@@ -2,4 +2,6 @@
 
 [[Home|Main Page]]
 
-# Introduction
+=== Introduction ===
+
+* [[Manual:Code Structure]]
