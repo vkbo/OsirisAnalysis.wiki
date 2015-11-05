@@ -12,7 +12,7 @@ OsirisAnalysis is organised into four levels. The tools can be used at any level
 
 ## Level 1
 
-** Contains **
+**Contains**
 
 * OsirisData Class
 * OsirisConfig Class
@@ -23,7 +23,7 @@ This is the minimum usage level of the analysis tool. From here you can extract 
 
 ## Level 2
 
-** Contains **
+**Contains**
 
 * BField Class
 * EField Class
@@ -37,7 +37,7 @@ These classes are typically useful to access directly when making plot scripts f
 
 ## Level 3
 
-** Contains **
+**Contains**
 
 * fPlot... Functions
 * fAnim... Functions
@@ -46,7 +46,7 @@ These functions output common and pre-formatted standard plots based on the data
 
 ## Level 4
 
-** Contains **
+**Contains**
 
 * Analyse2D
 * uiTrackDensity
