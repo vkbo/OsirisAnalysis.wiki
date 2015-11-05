@@ -1,7 +1,7 @@
 == Content ==
 
-# [[#Structure|Structure]]
-#* [[#Level_1|Level 1]]
+# [[Code Structure#Structure|Structure]]
+#* [[#Level 1]]
 
 == Structure ==
 
