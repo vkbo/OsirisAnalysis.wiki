@@ -1,7 +1,9 @@
 ## Content
 
  * [General](Data Type Classes#General)
- * [BField and EField](Data Type Classes#BField and EField)
+ * [Classes](Data Type Classes#Classes)
+  * [BField and EField](Data Type Classes#BField and EField Classes)
+  * [Charge](Data Type Classes#Charge Class)
 
 
 ## General
@@ -18,5 +20,13 @@ oCH = Charge(od, 'EB', 'Units', 'SI', 'X1Scale', 'mm', 'X2Scale', 'mm');
 oCH.Time = 10;
 ```
 
-## BField and EField
+## Classes
+
+The currently available data type classes are:
+
+### BField and EField Classes
+
+These wraps the electric and magnetic field data sets and perform whatever unit conversion desired as well as any x and y size limits. The only method is currently returning a matrix of the density of the field with the given restrictions.
+
+### Charge Class
 
