@@ -1,0 +1,16 @@
+== Content ==
+
+# [[#Structure|Structure]]
+#* [[#Level_1|Level 1]]
+
+== Structure ==
+
+OsirisAnalysis is organised into four levels. The tools can be used at any level depending on your needs.
+
+=== Level 1 ===
+
+''' Classes '''
+* OsirisData
+* OsirisConfig
+
+The first level contains the base data class `OsirisData`. The
