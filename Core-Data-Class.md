@@ -1,7 +1,10 @@
 ## Content
 
 * [OsirisData](Core Data Class#OsirisData)
+ * [Accessing Data](Core Data Class#Accessing Data)
+ * [Data Set Information](Core Data Class#Data Set Information)
 * [OsirisConfig](Core Data Class#OsirisConfig)
+* [Naming Conventions](Core Data Class#Naming Conventions)
 
 ## OsirisData
 
@@ -39,6 +42,14 @@ The columns are as follows:
  9. **tag1** - Particle tag 1
  10. **tag2** - Particle tag 2
 
+### Data Set Information
+
+There are three functions that will print some simulation information to the workspace.
+
+ * `od.Info()` - Prints general simulation info.
+ * `od.PlasmaInfo()` - Prints information about the plasma.
+ * `od.BeamInfo('EB')` - Prints infomration about a specific beam.
+
 ## OsirisConfig
 
 This class looks for the input file used for the Osiris simulation and tries to extract the simulation variables. It generates a tree of extracted variables and conversion factors accessible through the OsirisData class as `od.Config.Variables`. The raw data from the input file is available from `od.Config.Raw`.
@@ -49,3 +60,15 @@ The `od.Config` struct also contains four switches:
  * **HasTracks** is 1 if the folder `MS/TRACKS` exists (particle tracking data), otherwise 0.
  * **Completed** is 1 if the simulation is completed by checking if the folder `MS/TIMINGS` exists, otherwise 0.
  * **Consistent** is 1 if all data dump folders have the same number of files, otherwise 0.
+
+## Naming Conventions
+
+OsirisAnalysis tries to translate the names of the species in the input file to a specific naming scheme that it uses internally. Best practice is to use this naming scheme in the input file in the first place as the flexibility of the code has not been tested. The naming convention is as follows:
+
+**Beam Particle Species**
+
+Beams are named in camel case as species name followed by "Beam". Example: ElectronBeam, ProtonBeam, IonBeam.
+
+**Plasma Particle Species**
+
+Plasma is named in camel case with "Plasma" followed by species name. Example: PlasmaElectrons, PlasmaIons.
