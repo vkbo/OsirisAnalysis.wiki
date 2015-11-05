@@ -2,9 +2,9 @@
 
 1. [Structure](Code Structure#Structure)
  * [Level 1: Core Data Class](Code Structure#Level 1 Core Data Class)
- * [Level 2](Code Structure#Level 2): Data Type Classes
- * [Level 3](Code Structure#Level 3): Plot Functions
- * [Level 4](Code Structure#Level 4): Graphical User Interface
+ * [Level 2: Data Type Classes](Code Structure#Level 2 Data Type Classes)
+ * [Level 3: Plot Functions](Code Structure#Level 3 Plot Functions)
+ * [Level 4: Graphical User Interface](Code Structure#Level 4 Graphical User Interface)
 
 ## Structure
 
@@ -21,7 +21,7 @@ The first level contains the base data class OsirisData. OsirisData wraps the da
 
 This is the minimum usage level of the analysis tool. From here you can extract data as matrices and extract simulation variables and conversion factors.
 
-## Level 2
+## Level 2: Data Type Classes
 
 **Contains**
 
@@ -35,7 +35,7 @@ These classes take an OsirisData object as input and perform various calculation
 
 These classes are typically useful to access directly when making plot scripts for more complicated figures for publications.
 
-## Level 3
+## Level 3: Plot Functions
 
 **Contains**
 
@@ -44,7 +44,7 @@ These classes are typically useful to access directly when making plot scripts f
 
 These functions output common and pre-formatted standard plots based on the data type classes. They take a minimum set of variables, and have a number of custom input options. These functions are mainly designed for analysis in order to speed up the process of analysing the data.
 
-## Level 4
+## Level 4: Graphical User Interface
 
 **Contains**
 
