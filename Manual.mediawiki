@@ -1,6 +1,6 @@
 == Content ==
 
-[[Home|Main Page]]
+Back to [[Home|Main Page]]
 
 === Introduction ===
 
