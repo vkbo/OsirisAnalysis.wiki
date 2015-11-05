@@ -1,7 +1,7 @@
 # Content
 
 1. [Structure](Code Structure#Structure)
- * [Level 1: Core Data Class](Code Structure#Level 1: Core Data Class)
+ * [Level 1: Core Data Class](Code Structure#Level 1 Core Data Class)
  * [Level 2](Code Structure#Level 2): Data Type Classes
  * [Level 3](Code Structure#Level 3): Plot Functions
  * [Level 4](Code Structure#Level 4): Graphical User Interface
@@ -10,7 +10,7 @@
 
 OsirisAnalysis is organised into four levels. The tools can be used at any level depending on your needs.
 
-## Level 1
+## Level 1: Core Data Class
 
 **Contains**
 
