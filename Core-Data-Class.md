@@ -28,16 +28,16 @@ This returns a matrix of the charge density for the electron beam from data dump
 In the case of requesting RAW data dumps (the macro particles), these are returned as a 8-by-N matrix instead of 7 (for 2D) or 8 (for 3D) individual arrays, which is the way Osiris stores the data.
 
 The columns are as follows:
- 1. x1 - Longitudinal axis.
- 2. x2 - Radial or horizontal axis.
- 3. x3 - Azimuthal or vertical axis. For 2D this one is zero.
- 4. p1 - Longitudinal momentum
- 5. p2 - Radial or horizontal momentum.
- 6. p3 - Azimuthal or vertical momentum.
- 7. ene - Particle energy
- 8. q - Particle charge
- 9. tag1 - Particle tag 1
- 10. tag2 - Particle tag 2
+ 1. **x1** - Longitudinal axis.
+ 2. **x2** - Radial or horizontal axis.
+ 3. **x3** - Azimuthal or vertical axis. For 2D this one is zero.
+ 4. **p1** - Longitudinal momentum
+ 5. **p2** - Radial or horizontal momentum.
+ 6. **p3** - Azimuthal or vertical momentum.
+ 7. **ene** - Particle energy
+ 8. **q** - Particle charge
+ 9. **tag1** - Particle tag 1
+ 10. **tag2** - Particle tag 2
 
 ## OsirisConfig
 
@@ -45,7 +45,7 @@ This class looks for the input file used for the Osiris simulation and tries to 
 
 The `od.Config` struct also contains four switches:
 
- * `HasData` is 1 if the folder `MS` (Osiris data folder) exists, otherwise 0.
- * `HasTracks` is 1 if the folder `MS/TRACKS` exists (particle tracking data), otherwise 0.
- * `Completed` is 1 if the simulation is completed by checking if the folder `MS/TIMINGS` exists, otherwise 0.
- * `Consistent` is 1 if all data dump folders have the same number of files, otherwise 0.
+ * **HasData** is 1 if the folder `MS` (Osiris data folder) exists, otherwise 0.
+ * **HasTracks** is 1 if the folder `MS/TRACKS` exists (particle tracking data), otherwise 0.
+ * **Completed** is 1 if the simulation is completed by checking if the folder `MS/TIMINGS` exists, otherwise 0.
+ * **Consistent** is 1 if all data dump folders have the same number of files, otherwise 0.
