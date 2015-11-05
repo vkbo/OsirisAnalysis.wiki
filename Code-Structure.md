@@ -54,3 +54,5 @@ These functions output common and pre-formatted standard plots based on the data
 These are graphical user interfaces designed to quickly browse through data and do preliminary data analysis. Analyse2D is simply a wrapper for the standard plot functions, and loads simulation datasets via button clicks and dropdown menus.
 
 The uiTrackDensity tool is designed to study various smaller structures of the beam density data or the fields. This tool can also output this data for later usage, like tracking the position of a specific peak of a phase of the electric field. The main benefit of doing this visually is that you can makes sure you tracking is actually tracking the correct structure.
+
+![Analyse2D](https://raw.githubusercontent.com/wiki/Jadzia626/OsirisAnalysis/Images/Analyse2D.png)
