@@ -5,11 +5,11 @@
 **[Manual](Manual)**
 
 **Introduction**
- * [Code Structure](Code Structure)
- * [Getting Started](Getting Started)
+ * [Code Structure](Code_Structure)
+ * [Getting Started](Getting_Started)
 
 **Usage**
- * [Core Data Class](Core Data Class)
- * [Data Type Classes](Data Type Classes)
- * [Plot Functions](Plot Functions)
- * [Graphical User Interface](Graphical User Interface)
+ * [Core Data Class](Core_Data_Class)
+ * [Data Type Classes](Data_Type_Classes)
+ * [Plot Functions](Plot_Functions)
+ * [Graphical User Interface](Graphical_User_Interface)
