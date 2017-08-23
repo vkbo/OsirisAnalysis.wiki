@@ -5,3 +5,5 @@ Department of Physics<br>
 University of Oslo, Norway
 
 === Content ===
+
+Content moved to main repository readme file.
